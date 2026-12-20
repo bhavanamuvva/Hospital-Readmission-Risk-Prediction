@@ -1,0 +1,51 @@
+patient_label,age,time_in_hospital,number_inpatient,number_emergency,readmission_probability,predicted_class_default_0_50,predicted_class_thr_0.51,predicted_label,risk_group,risk_rank,actual_readmitted_30d,allocated_resource
+ENC-137403702_PAT-63019143,[40-50),3,3,1,0.5696,1,1,Readmitted (<30d),Very High Risk,1,1,Tier 1: Priority 48h Transitional Care Coordinator
+ENC-44613552_PAT-66077433,[80-90),9,0,0,0.5627,1,1,Readmitted (<30d),Very High Risk,2,0,Tier 1: Priority 48h Transitional Care Coordinator
+ENC-119151816_PAT-20441772,[40-50),6,2,0,0.5581,1,1,Readmitted (<30d),High Risk,3,0,Tier 1: Priority 48h Transitional Care Coordinator
+ENC-135860340_PAT-66364029,[50-60),10,3,0,0.5482,1,1,Readmitted (<30d),High Risk,4,1,Tier 1: Priority 48h Transitional Care Coordinator
+ENC-403737938_PAT-40942287,[60-70),1,3,0,0.5363,1,1,Readmitted (<30d),High Risk,5,0,Tier 1: Priority 48h Transitional Care Coordinator
+ENC-60517794_PAT-23474520,[80-90),8,0,0,0.5315,1,1,Readmitted (<30d),High Risk,6,0,Tier 1: Priority 48h Transitional Care Coordinator
+ENC-127615824_PAT-52665858,[70-80),14,0,0,0.531,1,1,Readmitted (<30d),High Risk,7,0,Tier 1: Priority 48h Transitional Care Coordinator
+ENC-127712454_PAT-99730422,[30-40),5,2,0,0.5282,1,1,Readmitted (<30d),High Risk,8,0,Tier 1: Priority 48h Transitional Care Coordinator
+ENC-122011812_PAT-55077174,[60-70),7,1,0,0.5251,1,1,Readmitted (<30d),High Risk,9,0,Tier 1: Priority 48h Transitional Care Coordinator
+ENC-97279044_PAT-24122889,[70-80),7,0,1,0.5182,1,1,Readmitted (<30d),High Risk,10,0,Tier 1: Priority 48h Transitional Care Coordinator
+ENC-207014220_PAT-102644622,[70-80),2,1,1,0.5156,1,1,Readmitted (<30d),High Risk,11,1,Tier 2: 72h Nurse Phone Follow-Up
+ENC-153688770_PAT-36505485,[80-90),4,0,0,0.5143,1,1,Readmitted (<30d),High Risk,12,0,Tier 2: 72h Nurse Phone Follow-Up
+ENC-135497376_PAT-103710654,[80-90),4,0,0,0.5006,1,0,Not Readmitted,High Risk,13,0,Tier 2: 72h Nurse Phone Follow-Up
+ENC-234850638_PAT-89970282,[50-60),6,0,1,0.496,0,0,Not Readmitted,Moderate Risk,14,0,Tier 2: 72h Nurse Phone Follow-Up
+ENC-64661910_PAT-11021994,[80-90),8,0,0,0.4944,0,0,Not Readmitted,Moderate Risk,15,0,Tier 2: 72h Nurse Phone Follow-Up
+ENC-194322966_PAT-44154504,[70-80),1,1,0,0.4943,0,0,Not Readmitted,Moderate Risk,16,0,Tier 2: 72h Nurse Phone Follow-Up
+ENC-133271166_PAT-96432336,[80-90),6,0,0,0.4942,0,0,Not Readmitted,Moderate Risk,17,0,Tier 2: 72h Nurse Phone Follow-Up
+ENC-437943050_PAT-86724999,[70-80),6,1,0,0.4922,0,0,Not Readmitted,Moderate Risk,18,1,Tier 2: 72h Nurse Phone Follow-Up
+ENC-44938434_PAT-68768397,[50-60),10,0,0,0.4896,0,0,Not Readmitted,Moderate Risk,19,0,Tier 2: 72h Nurse Phone Follow-Up
+ENC-175624794_PAT-94549140,[50-60),9,0,0,0.4846,0,0,Not Readmitted,Moderate Risk,20,0,Tier 2: 72h Nurse Phone Follow-Up
+ENC-436215428_PAT-184487729,[70-80),3,0,0,0.4823,0,0,Not Readmitted,Moderate Risk,21,0,Tier 3: Standard Discharge & Routine PCP
+ENC-234279654_PAT-48805839,[80-90),6,0,0,0.4758,0,0,Not Readmitted,Moderate Risk,22,0,Tier 3: Standard Discharge & Routine PCP
+ENC-149153964_PAT-99822897,[60-70),5,0,0,0.4731,0,0,Not Readmitted,Moderate Risk,23,0,Tier 3: Standard Discharge & Routine PCP
+ENC-107757582_PAT-24407676,[50-60),4,1,0,0.4722,0,0,Not Readmitted,Moderate Risk,24,0,Tier 3: Standard Discharge & Routine PCP
+ENC-336143624_PAT-110281689,[60-70),10,0,0,0.4656,0,0,Not Readmitted,Moderate Risk,25,0,Tier 3: Standard Discharge & Routine PCP
+ENC-145225362_PAT-87187923,[90-100),5,0,0,0.465,0,0,Not Readmitted,Moderate Risk,26,0,Tier 3: Standard Discharge & Routine PCP
+ENC-228370950_PAT-100461672,[70-80),4,1,0,0.4622,0,0,Not Readmitted,Moderate Risk,27,1,Tier 3: Standard Discharge & Routine PCP
+ENC-136589034_PAT-102296727,[80-90),6,0,0,0.4569,0,0,Not Readmitted,Moderate Risk,28,0,Tier 3: Standard Discharge & Routine PCP
+ENC-127897080_PAT-22263327,[40-50),5,1,0,0.4562,0,0,Not Readmitted,Moderate Risk,29,0,Tier 3: Standard Discharge & Routine PCP
+ENC-424327412_PAT-131963198,[60-70),5,0,0,0.4555,0,0,Not Readmitted,Moderate Risk,30,1,Tier 3: Standard Discharge & Routine PCP
+ENC-174673242_PAT-32844096,[60-70),4,0,0,0.455,0,0,Not Readmitted,Moderate Risk,31,0,Tier 3: Standard Discharge & Routine PCP
+ENC-152519868_PAT-38742624,[20-30),7,0,0,0.4523,0,0,Not Readmitted,Moderate Risk,32,0,Tier 3: Standard Discharge & Routine PCP
+ENC-412083452_PAT-59144301,[80-90),1,1,1,0.4391,0,0,Not Readmitted,Moderate Risk,33,0,Tier 3: Standard Discharge & Routine PCP
+ENC-84878424_PAT-1381077,[50-60),3,0,0,0.4381,0,0,Not Readmitted,Moderate Risk,34,0,Tier 3: Standard Discharge & Routine PCP
+ENC-120142902_PAT-35380323,[50-60),3,0,0,0.4301,0,0,Not Readmitted,Moderate Risk,35,0,Tier 3: Standard Discharge & Routine PCP
+ENC-35456934_PAT-70588170,[60-70),3,0,0,0.4277,0,0,Not Readmitted,Moderate Risk,36,0,Tier 3: Standard Discharge & Routine PCP
+ENC-85490586_PAT-15995655,[80-90),6,0,0,0.4248,0,0,Not Readmitted,Moderate Risk,37,0,Tier 3: Standard Discharge & Routine PCP
+ENC-26320866_PAT-4087368,[60-70),2,0,0,0.4226,0,0,Not Readmitted,Moderate Risk,38,0,Tier 3: Standard Discharge & Routine PCP
+ENC-81015228_PAT-13584312,[20-30),2,0,0,0.4186,0,0,Not Readmitted,Low Risk,39,0,Tier 3: Standard Discharge & Routine PCP
+ENC-380883986_PAT-67196016,[60-70),5,0,0,0.4165,0,0,Not Readmitted,Low Risk,40,0,Tier 3: Standard Discharge & Routine PCP
+ENC-165376296_PAT-58586445,[60-70),3,0,0,0.4137,0,0,Not Readmitted,Low Risk,41,0,Tier 3: Standard Discharge & Routine PCP
+ENC-123288732_PAT-42593769,[60-70),1,0,0,0.4112,0,0,Not Readmitted,Low Risk,42,0,Tier 3: Standard Discharge & Routine PCP
+ENC-31247232_PAT-15525639,[50-60),7,0,0,0.4109,0,0,Not Readmitted,Low Risk,43,0,Tier 3: Standard Discharge & Routine PCP
+ENC-71423184_PAT-8147178,[50-60),6,0,0,0.4061,0,0,Not Readmitted,Low Risk,44,0,Tier 3: Standard Discharge & Routine PCP
+ENC-77845008_PAT-178236,[90-100),7,2,0,0.4037,0,0,Not Readmitted,Low Risk,45,0,Tier 3: Standard Discharge & Routine PCP
+ENC-105846150_PAT-541755,[70-80),3,1,0,0.3879,0,0,Not Readmitted,Low Risk,46,1,Tier 3: Standard Discharge & Routine PCP
+ENC-287534142_PAT-84410676,[40-50),4,0,0,0.3844,0,0,Not Readmitted,Low Risk,47,0,Tier 3: Standard Discharge & Routine PCP
+ENC-170759208_PAT-23977197,[40-50),1,1,0,0.3647,0,0,Not Readmitted,Low Risk,48,0,Tier 3: Standard Discharge & Routine PCP
+ENC-211192620_PAT-86148756,[50-60),1,0,0,0.3513,0,0,Not Readmitted,Low Risk,49,0,Tier 3: Standard Discharge & Routine PCP
+ENC-165668586_PAT-29221596,[60-70),2,0,0,0.3271,0,0,Not Readmitted,Low Risk,50,0,Tier 3: Standard Discharge & Routine PCP

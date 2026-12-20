@@ -1,0 +1,6 @@
+patient_label,age,time_in_hospital,number_inpatient,number_emergency,readmission_probability,predicted_class_default_0_50,predicted_class_thr_0.51,predicted_label,risk_group,risk_rank
+Sample_D_High_Utilizer_SNF,[70-80),9,4,3,0.5895,1,1,Readmitted (<30d),Very High Risk,1
+Sample_E_Repeated_Inpatient_AMA,[80-90),10,5,4,0.5634,1,1,Readmitted (<30d),Very High Risk,2
+Sample_C_Emergency_Insulin_Change,[60-70),7,1,2,0.5175,1,1,Readmitted (<30d),High Risk,3
+Sample_B_Moderate_Elderly,[70-80),5,0,0,0.4278,0,0,Not Readmitted,Moderate Risk,4
+Sample_A_Routine_Elective,[40-50),1,0,0,0.3258,0,0,Not Readmitted,Low Risk,5
